@@ -20,6 +20,8 @@ OpenAI Prism을 이용해서 빠르게 제작해보세요!
 1. 파일을 다운로드한다.
 2. Tex 에디터를 통해 수정하고 렌더링한다. Tex 에디터에 대해 잘 모르신다면 [Overleaf](https://www.overleaf.com)을 추천드립니다.
 
+또는 별도 설치나 에디터 설정 없이 [브라우저에서 이력서·경력기술서 바로 작성하기](https://socialistic.ai/ko/skill/latex-resume-template-kor-6a0036?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink) 링크로 경력·학력을 입력해 PDF와 `.tex` 파일을 바로 받아보실 수도 있습니다.
+
 # 예시
 
 ## 이력서
